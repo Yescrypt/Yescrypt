@@ -2,7 +2,7 @@
 <h3 align="center">Penetration Tester | Ethical Hacker | OSINT Researcher | Cybersecurity Mentor</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yescrypt" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/oultris" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=Yescrypt&style=for-the-badge&color=red&label=Profile+Views"/>
 </p>
 
@@ -32,15 +32,6 @@ Today I work as a **Penetration Tester**, conducting security assessments and vu
 - Vulnerability Research
 - Security Automation & Tooling
 - Cybersecurity Mentorship & Training
-
----
-
-## Featured Projects
-
-| Project | Description |
-|---|---|
-| 🔐 [**Persona**](https://github.com/Yescrypt/Persona) | Custom wordlist & username generator written in Go, with a built-in Uzbek module. Same category as CUPP / Username Anarchy. |
-| 🐧 [**Auto-APT-Update**](https://github.com/Yescrypt/Auto-Apt-Update) | Bash automation for Debian / Ubuntu / Kali system maintenance — APT/Flatpak/Snap updates, disk checks, notifications, cron. |
 
 ---
 
@@ -81,11 +72,11 @@ I run cybersecurity training focused on practical, real-world skills — coverin
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/yescrypt" target="_blank" rel="noopener noreferrer">
+<a href="https://www.linkedin.com/in/oultrid" target="_blank" rel="noopener noreferrer">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://t.me/Altroon_agent" target="_blank" rel="noopener noreferrer">
+<a href="https://t.me/oultris_agent" target="_blank" rel="noopener noreferrer">
 <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
 </a>
 
