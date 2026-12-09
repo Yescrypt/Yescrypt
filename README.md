@@ -72,7 +72,7 @@ I run cybersecurity training focused on practical, real-world skills — coverin
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/oultrid" target="_blank" rel="noopener noreferrer">
+<a href="https://www.linkedin.com/in/oultris" target="_blank" rel="noopener noreferrer">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
