@@ -8,20 +8,21 @@
   <a href="mailto:yescrypt571@gmail.com"><img src="https://img.shields.io/badge/Email-A9382B?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </p>
 
-I’m a penetration tester based in Tashkent, Uzbekistan. I assess web applications, APIs, and networks, and report findings with remediation guidance. I also build open-source security tools and work on closed-source software.
+I’m a penetration tester and full-stack developer based in Tashkent, Uzbekistan. I test web applications, APIs, and networks and report findings with remediation guidance. I build open-source security tools and work on closed-source software.
 
 ## Current work
 
-- **CVE research.** I’m investigating a potential vulnerability and documenting my findings.
 - **Application security.** I work with the [OWASP Top 10](https://owasp.org/projects/top-ten), [OWASP API Security Top 10](https://api-security.owasp.org/editions/2023/en/0x11-t10/), and [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/).
-- **AI-assisted development.** I use AI for prototyping, code review, and documentation. I validate changes with tests and manual review.
+- **Full-stack web development.** I build web applications from scratch, handling the frontend, backend, APIs, database integration, and deployment on Linux servers. That experience helps me quickly understand unfamiliar applications, trace how requests and data flow, and plan focused security tests.
+- **CVE research.** I’m investigating a potential vulnerability and documenting my findings.
+- **Claude & AI-assisted development.** I configure Claude and other AI assistants with project instructions, examples, and feedback. I use them for prototyping, code review, and documentation, and validate changes with tests and manual review.
 - **Cybersecurity mentorship.** I’ve mentored **70+ learners** through hands-on training in penetration testing fundamentals, web security, and OSINT.
 
 ## Selected projects
 
 | Project | What I built |
 | --- | --- |
-| [ToolBook](https://github.com/Yescrypt/ToolBook) | Self-hosted, offline security reference with 8,000+ commands explained in English and Uzbek. |
+| [ToolBook](https://github.com/Yescrypt/ToolBook) | Self-hosted Go web app backed by SQLite, with an offline reference of 8,000+ security commands explained in English and Uzbek. |
 | [DSIPS](https://github.com/Yescrypt/DSIPS) | Intrusion detection and prevention for Linux servers with automatic IP blocking and Telegram alerts. |
 | [LIDS](https://github.com/Yescrypt/lids) | Lightweight Linux monitoring agent that detects suspicious activity and sends real-time alerts. |
 | [ProbeSuite](https://github.com/Yescrypt/ProbeSuite) | Modular Python toolkit for organizing security assessments and producing structured reports. |
@@ -29,22 +30,65 @@ I’m a penetration tester based in Tashkent, Uzbekistan. I assess web applicati
 
 ## Technologies & tools
 
-### Security testing
+### Web & API penetration testing
 
 <p>
   <img src="https://img.shields.io/badge/Burp_Suite-A83E16?style=flat-square&amp;logo=burpsuite&amp;logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Metasploit_Framework-24668F?style=flat-square&amp;logo=metasploit&amp;logoColor=white" alt="Metasploit Framework" />
-  <img src="https://img.shields.io/badge/Nmap-24447C?style=flat-square" alt="Nmap" />
+  <img src="https://img.shields.io/badge/ZAP-23548B?style=flat-square&amp;logo=zap&amp;logoColor=white" alt="ZAP" />
   <img src="https://img.shields.io/badge/sqlmap-303846?style=flat-square" alt="sqlmap" />
   <img src="https://img.shields.io/badge/WPScan-1B5D7B?style=flat-square&amp;logo=wordpress&amp;logoColor=white" alt="WPScan" />
-  <img src="https://img.shields.io/badge/ZAP-23548B?style=flat-square&amp;logo=zap&amp;logoColor=white" alt="ZAP" />
-  <img src="https://img.shields.io/badge/Wireshark-17618C?style=flat-square&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Arjun-24447C?style=flat-square" alt="Arjun" />
+  <img src="https://img.shields.io/badge/Katana-24447C?style=flat-square" alt="Katana" />
+  <img src="https://img.shields.io/badge/Nikto-24447C?style=flat-square" alt="Nikto" />
+  <img src="https://img.shields.io/badge/Nuclei-24447C?style=flat-square" alt="Nuclei" />
 </p>
 
-### Development & infrastructure
+### Network & system testing
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,git,github,githubactions,docker,go,py,django,js,html,css,react,threejs,postgres,mysql,sqlite&amp;perline=9" alt="Linux, Bash, Git, GitHub, GitHub Actions, Docker, Go, Python, Django, JavaScript, HTML, CSS, React, Three.js, PostgreSQL, MySQL, and SQLite" />
+  <img src="https://img.shields.io/badge/Nmap-24447C?style=flat-square" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Naabu-24447C?style=flat-square" alt="Naabu" />
+  <img src="https://img.shields.io/badge/Wireshark-17618C?style=flat-square&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/enum4linux-24447C?style=flat-square" alt="enum4linux" />
+  <img src="https://img.shields.io/badge/Metasploit_Framework-24668F?style=flat-square&amp;logo=metasploit&amp;logoColor=white" alt="Metasploit Framework" />
+  <img src="https://img.shields.io/badge/Penelope-24447C?style=flat-square" alt="Penelope" />
+</p>
+
+### Password & authentication auditing
+
+<p>
+  <img src="https://img.shields.io/badge/Hydra-5A3D77?style=flat-square" alt="Hydra" />
+  <img src="https://img.shields.io/badge/Patator-5A3D77?style=flat-square" alt="Patator" />
+  <img src="https://img.shields.io/badge/Medusa-5A3D77?style=flat-square" alt="Medusa" />
+  <img src="https://img.shields.io/badge/Legba-5A3D77?style=flat-square" alt="Legba" />
+  <img src="https://img.shields.io/badge/hashcat-5A3D77?style=flat-square" alt="hashcat" />
+  <img src="https://img.shields.io/badge/John_the_Ripper-5A3D77?style=flat-square" alt="John the Ripper" />
+</p>
+
+### OSINT & metadata analysis
+
+Open-source intelligence (OSINT) research and file metadata analysis.
+
+<p>
+  <img src="https://img.shields.io/badge/ExifTool-1D6159?style=flat-square" alt="ExifTool" />
+</p>
+
+### Linux servers & databases
+
+Linux server administration, service monitoring, Bash automation, database management systems (DBMS), and role-based access control (RBAC).
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,bash,docker,postgres,mysql,sqlite" alt="Linux, Bash, Docker, PostgreSQL, MySQL, and SQLite" />
+</p>
+
+### Full-stack development & AI
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,py,django,js,html,css,react,threejs,git,github,githubactions&amp;perline=6" alt="Go, Python, Django, JavaScript, HTML, CSS, React, Three.js, Git, GitHub, and GitHub Actions" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Claude-A54932?style=flat-square&amp;logo=claude&amp;logoColor=white" alt="Claude" />
 </p>
 
 ## GitHub activity
