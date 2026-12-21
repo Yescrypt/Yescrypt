@@ -3,44 +3,334 @@
   "name": "OUTIS",
   "role": "Penetration tester & security mentor",
   "location": "Tashkent, Uzbekistan",
-  "photo": "profile/photo.jpg",
-  "crop": { "x": 0.5, "y": 0.45, "size": 0.9 },
+  "photo": "profile/photo.png",
+  "crop": {
+    "x": 0.56,
+    "y": 0.41,
+    "size": 0.4
+  },
   "backgroundTolerance": 42,
   "about": [
-    { "message": "research: investigating a potential CVE", "date": "2026-12" },
-    { "message": "learn: AI-assisted malware analysis", "date": "2026-12" },
-    { "message": "ship: ToolBook, an offline pentest cheat sheet", "date": "2026-11" },
-    { "message": "init: started on GitHub", "date": "2024-07" }
+    {
+      "message": "research: investigating a potential CVE",
+      "date": "2026-12"
+    },
+    {
+      "message": "learn: AI-assisted malware analysis",
+      "date": "2026-12"
+    },
+    {
+      "message": "ship: ToolBook, an offline pentest cheat sheet",
+      "date": "2026-11"
+    },
+    {
+      "message": "init: started on GitHub",
+      "date": "2024-07"
+    }
   ],
   "stack": [
-    { "name": "Kali Linux", "icon": "kalilinux" },
-    { "name": "Linux", "icon": "linux" },
-    { "name": "Python", "icon": "python" },
-    { "name": "Bash", "icon": "gnubash" },
-    { "name": "Go", "icon": "go" },
-    { "name": "Django", "icon": "django" },
-    { "name": "JavaScript", "icon": "javascript" },
-    { "name": "React", "icon": "react" },
-    { "name": "Docker", "icon": "docker" },
-    { "name": "PostgreSQL", "icon": "postgresql" },
-    { "name": "Git", "icon": "git" },
-    { "name": "Burp Suite", "icon": "burpsuite" },
-    { "name": "ZAP", "icon": "zap" },
-    { "name": "Nmap", "icon": "nmap" },
-    { "name": "Metasploit", "icon": "metasploit" },
-    { "name": "Wireshark", "icon": "wireshark" }
+    {
+      "name": "Kali Linux",
+      "icon": "kalilinux"
+    },
+    {
+      "name": "Linux",
+      "icon": "linux"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "Bash",
+      "icon": "gnubash"
+    },
+    {
+      "name": "Go",
+      "icon": "go"
+    },
+    {
+      "name": "Django",
+      "icon": "django"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "Burp Suite",
+      "icon": "burpsuite"
+    },
+    {
+      "name": "ZAP",
+      "icon": "zap"
+    },
+    {
+      "name": "Nmap",
+      "icon": "nmap"
+    },
+    {
+      "name": "Metasploit",
+      "icon": "metasploit"
+    },
+    {
+      "name": "Wireshark",
+      "icon": "wireshark"
+    }
   ],
   "projects": [
-    { "name": "ToolBook", "url": "https://github.com/Yescrypt/ToolBook", "description": "Offline reference of security commands, explained in English and Uzbek.", "language": "Go", "tags": ["pentest", "sqlite", "self-hosted"] },
-    { "name": "DSIPS", "url": "https://github.com/Yescrypt/DSIPS", "description": "IDS/IPS for Linux servers with automatic IP blocking and Telegram alerts.", "language": "Python", "tags": ["ids-ips", "linux", "telegram"] },
-    { "name": "LIDS", "url": "https://github.com/Yescrypt/lids", "description": "Lightweight Linux monitoring agent that sends real-time alerts.", "language": "Python", "tags": ["monitoring", "linux", "alerts"] },
-    { "name": "ProbeSuite", "url": "https://github.com/Yescrypt/ProbeSuite", "description": "Modular toolkit for security assessments and structured reports.", "language": "Python", "tags": ["pentest", "reporting"] }
+    {
+      "name": "ToolBook",
+      "url": "https://github.com/Yescrypt/ToolBook",
+      "description": "Offline reference of security commands, explained in English and Uzbek.",
+      "language": "Go",
+      "tags": [
+        "pentest",
+        "sqlite",
+        "self-hosted"
+      ]
+    },
+    {
+      "name": "DSIPS",
+      "url": "https://github.com/Yescrypt/DSIPS",
+      "description": "IDS/IPS for Linux servers with automatic IP blocking and Telegram alerts.",
+      "language": "Python",
+      "tags": [
+        "ids-ips",
+        "linux",
+        "telegram"
+      ]
+    },
+    {
+      "name": "LIDS",
+      "url": "https://github.com/Yescrypt/lids",
+      "description": "Lightweight Linux monitoring agent that sends real-time alerts.",
+      "language": "Python",
+      "tags": [
+        "monitoring",
+        "linux",
+        "alerts"
+      ]
+    },
+    {
+      "name": "ProbeSuite",
+      "url": "https://github.com/Yescrypt/ProbeSuite",
+      "description": "Modular toolkit for security assessments and structured reports.",
+      "language": "Python",
+      "tags": [
+        "pentest",
+        "reporting"
+      ]
+    },
+    {
+      "name": "Persona",
+      "url": "https://github.com/Yescrypt/Persona",
+      "description": "Fast, persona-driven CLI password generator written in Go.",
+      "language": "Go",
+      "tags": [
+        "cli",
+        "security"
+      ]
+    },
+    {
+      "name": "CyberSecurityVakansiya",
+      "url": "https://t.me/CyberSecurityVakansiya",
+      "description": "Telegram hiring platform I founded for Uzbekistan's cybersecurity community.",
+      "language": "Telegram",
+      "tags": [
+        "community",
+        "jobs"
+      ]
+    }
   ],
   "links": [
-    { "label": "Telegram", "url": "https://t.me/oultris_agent", "icon": "telegram" },
-    { "label": "GitHub", "url": "https://github.com/Yescrypt", "icon": "github" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/oultris", "icon": "linkedin" },
-    { "label": "Email", "url": "mailto:yescrypt571@gmail.com", "icon": "email" }
+    {
+      "label": "Telegram",
+      "url": "https://t.me/oultris_agent",
+      "icon": "telegram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Yescrypt",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/oultris",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:yescrypt571@gmail.com",
+      "icon": "email"
+    }
   ],
-  "colors": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "squares": ["#161b22", "#0c2d6b", "#1158c7", "#388bfd", "#79c0ff"]}
+  "colors": {
+    "card": "#0d1117",
+    "border": "#30363d",
+    "text": "#e6edf3",
+    "muted": "#8b949e",
+    "squares": [
+      "#161b22",
+      "#0c2d6b",
+      "#1158c7",
+      "#388bfd",
+      "#79c0ff"
+    ]
+  },
+  "bio": "I'm a penetration tester and full-stack developer based in Tashkent. I test web applications, APIs and networks and report findings with remediation guidance. I build open-source security tools and have mentored 70+ learners.",
+  "focus": [
+    {
+      "title": "Application security",
+      "text": "OWASP Top 10, API Security Top 10, Top 10 for LLM Applications"
+    },
+    {
+      "title": "Full-stack development",
+      "text": "Frontend, backend, APIs, databases, Linux deployment"
+    },
+    {
+      "title": "CVE research",
+      "text": "Investigating a potential vulnerability and documenting findings"
+    },
+    {
+      "title": "SOC & malware analysis",
+      "text": "Alert triage, log review, IOC enrichment, AI-assisted analysis"
+    },
+    {
+      "title": "AI & LLM workflows",
+      "text": "Prototyping, code review, documentation, verified by tests"
+    },
+    {
+      "title": "Mentorship",
+      "text": "70+ learners: pentest fundamentals, web security, OSINT"
+    }
+  ],
+  "toolbox": [
+    {
+      "group": "Web & API testing",
+      "items": [
+        "Burp Suite",
+        "ZAP",
+        "sqlmap",
+        "WPScan",
+        "Arjun",
+        "Katana",
+        "Nikto"
+      ]
+    },
+    {
+      "group": "Vulnerability scan",
+      "items": [
+        "Tenable Nessus",
+        "Greenbone OpenVAS",
+        "Pentest-Tools.com",
+        "Nuclei"
+      ]
+    },
+    {
+      "group": "Network & system",
+      "items": [
+        "Nmap",
+        "Naabu",
+        "Wireshark",
+        "enum4linux",
+        "Metasploit",
+        "Penelope"
+      ]
+    },
+    {
+      "group": "Password auditing",
+      "items": [
+        "Hydra",
+        "Patator",
+        "Medusa",
+        "Legba",
+        "hashcat",
+        "John the Ripper"
+      ]
+    },
+    {
+      "group": "Exposure & DNS",
+      "items": [
+        "Shodan",
+        "Censys",
+        "crt.sh",
+        "DNSDumpster",
+        "urlscan.io",
+        "Wayback Machine"
+      ]
+    },
+    {
+      "group": "IOC enrichment",
+      "items": [
+        "VirusTotal",
+        "AbuseIPDB"
+      ]
+    },
+    {
+      "group": "Discovery & OSINT",
+      "items": [
+        "Amass",
+        "Subfinder",
+        "theHarvester",
+        "SpiderFoot",
+        "Maltego",
+        "ExifTool"
+      ]
+    },
+    {
+      "group": "Servers & databases",
+      "items": [
+        "Linux",
+        "Bash",
+        "Docker",
+        "PostgreSQL",
+        "MySQL",
+        "SQLite",
+        "RBAC"
+      ]
+    },
+    {
+      "group": "Development",
+      "items": [
+        "Go",
+        "Python",
+        "Django",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "React",
+        "Three.js",
+        "Git",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "group": "AI & LLM",
+      "items": [
+        "Claude",
+        "ChatGPT",
+        "DeepSeek",
+        "PentestGPT",
+        "HackerAI",
+        "ShellGPT"
+      ]
+    }
+  ]
 }
