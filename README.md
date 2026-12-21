@@ -21,12 +21,12 @@
 </p>
 
 <p align="center">
-  <img src="profile/cards/stats.svg" width="49%" alt="GitHub stats: 399 commits in the last year, 106 pull requests, 37 issues, 120 stars, 54 repos">
+  <img src="profile/cards/stats.svg" width="49%" alt="GitHub stats: 401 commits in the last year, 106 pull requests, 37 issues, 120 stars, 54 repos">
   <img src="profile/cards/languages.svg" width="49%" alt="Languages: Python 32%, Go 19%, TypeScript 17%, CSS 11%, HTML 9%, Other 12%">
 </p>
 
 <p align="center">
-  <img src="profile/cards/streak.svg" width="100%" alt="556 contributions in the last year; current streak 1 days; longest streak 8 days">
+  <img src="profile/cards/streak.svg" width="100%" alt="558 contributions in the last year; current streak 1 days; longest streak 8 days">
 </p>
 
 <p align="center">
@@ -45,14 +45,14 @@
 
 <p align="center">
   <a href="https://github.com/Yescrypt/Persona"><img src="profile/cards/project-persona.svg" width="49%" alt="Persona: Fast, persona-driven CLI password generator written in Go. (Go)"></a>
-  <a href="https://t.me/CyberVakansiya"><img src="profile/cards/project-cybersecurityvakansiya.svg" width="49%" alt="CyberVakansiya: Telegram hiring platform I founded for Uzbekistan&#39;s cybersecurity community. (Telegram)"></a>
+  <a href="https://t.me/CyberVakansiya"><img src="profile/cards/project-cybervakansiya.svg" width="49%" alt="CyberVakansiya: Telegram hiring platform I founded for Uzbekistan&#39;s cybersecurity community. (Telegram)"></a>
 </p>
 
 <p align="center">
   <a href="https://t.me/oultris_agent"><img src="profile/cards/link-telegram.svg" width="23%" alt="Telegram"></a>
   <a href="https://github.com/Yescrypt"><img src="profile/cards/link-github.svg" width="23%" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/oultris"><img src="profile/cards/link-linkedin.svg" width="23%" alt="LinkedIn"></a>
-  <a href="mailto:yescrypt571@gmail.com"><img src="profile/cards/link-email.svg" width="23%" alt="Email"></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=yescrypt571@gmail.com"><img src="profile/cards/link-email.svg" width="23%" alt="Email"></a>
 </p>
 
 <p align="center">
