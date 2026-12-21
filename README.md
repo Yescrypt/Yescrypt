@@ -52,7 +52,7 @@
   <a href="https://t.me/oultris_agent"><img src="profile/cards/link-telegram.svg" width="23%" alt="Telegram"></a>
   <a href="https://github.com/Yescrypt"><img src="profile/cards/link-github.svg" width="23%" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/oultris"><img src="profile/cards/link-linkedin.svg" width="23%" alt="LinkedIn"></a>
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=yescrypt571@gmail.com"><img src="profile/cards/link-email.svg" width="23%" alt="Email"></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=k.oultris@gmail.com"><img src="profile/cards/link-email.svg" width="23%" alt="Email"></a>
 </p>
 
 <p align="center">
