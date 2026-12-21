@@ -42,5 +42,5 @@
     { "label": "LinkedIn", "url": "https://www.linkedin.com/in/oultris", "icon": "linkedin" },
     { "label": "Email", "url": "mailto:yescrypt571@gmail.com", "icon": "email" }
   ],
-  "colors": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"] }
+  "colors": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "squares": ["#161b22", "#0c2d6b", "#1158c7", "#388bfd", "#79c0ff"]}
 }
