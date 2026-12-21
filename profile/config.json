@@ -1,6 +1,6 @@
 {
   "username": "Yescrypt",
-  "name": "OUTIS",
+  "name": "OULTRIS",
   "role": "Penetration tester & security mentor",
   "location": "Tashkent, Uzbekistan",
   "photo": "profile/photo.png",
@@ -177,7 +177,7 @@
     },
     {
       "label": "Email",
-      "url": "https://mail.google.com/mail/?view=cm&fs=1&to=yescrypt571@gmail.com",
+      "url": "https://mail.google.com/mail/?view=cm&fs=1&to=k.oultris@gmail.com",
       "icon": "email"
     }
   ],
