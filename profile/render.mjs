@@ -182,11 +182,15 @@ const photo = await photoCells();
 const header = () => card({ w: 1280, h: 420, loop: 13, title: `${cfg.name} — ${cfg.role}, ${cfg.location}` }, ({ c, sq, text, rect }) => {
   const sh = shades(sq);
   let body = '';
+  // Photo squares rain down and pile up: bottom rows land first, with a little scatter.
+  const scatter = rng('fall');
   photo.cells.forEach((v, i) => {
     const x = i % 40, y = (i / 40) | 0;
     const level = v === null ? null : Math.round(v * 6);
-    body += rect(30 + x * 9, 30 + y * 9, 7.6, level === null ? sq[0] : sh[level], level === null ? {} : { cls: 'pop', delay: (x + y) * 0.028 });
+    body += rect(30 + x * 9, 30 + y * 9, 7.6, sq[0]);
+    if (level !== null) body += rect(30 + x * 9, 30 + y * 9, 7.6, sh[level], { cls: 'fall', delay: (39 - y) * 0.075 + scatter() * 0.7 });
   });
+  body = body.replace(/<rect[^>]*class="fall"[^>]*\/>/g, '') + (body.match(/<rect[^>]*class="fall"[^>]*\/>/g) ?? []).join('');
   if (photo.placeholder) body += text(210, 408, 'Sample photo', { size: 12, fill: c.muted, anchor: 'middle' });
 
   const name = [...cfg.name.toUpperCase()].slice(0, 8);
@@ -216,7 +220,8 @@ const header = () => card({ w: 1280, h: 420, loop: 13, title: `${cfg.name} — $
   body += text(gx + gridW / 2, 340, cfg.location, { size: 20, fill: c.muted, anchor: 'middle', cls: 'fade', delay: 3.3 });
   const css = `@keyframes noise{0%,8%{opacity:1}22%,92%{opacity:0}100%{opacity:1}}.noise{opacity:0;animation:noise 13s linear infinite both}` +
     `@keyframes sweep{0%,36%{transform:translateX(0);opacity:1}55%{transform:translateX(${gridW + 240}px);opacity:1}56%,100%{transform:translateX(${gridW + 240}px);opacity:0}}.sweep{opacity:0;animation:sweep 13s ease-in-out infinite both}`;
-  return { body, css };
+  const fall = `@keyframes fall{0%{opacity:0;transform:translateY(-440px);animation-timing-function:cubic-bezier(.45,0,1,1)}1%{opacity:1}9%{transform:translateY(0);animation-timing-function:ease-out}10%{transform:translateY(-5px);animation-timing-function:ease-in}11%,90%{opacity:1;transform:translateY(0)}95%{opacity:0;transform:translateY(0)}100%{opacity:0;transform:translateY(-440px)}}.fall{animation:fall 13s linear infinite both}`;
+  return { body, css: css + fall };
 });
 
 const about = () => {
