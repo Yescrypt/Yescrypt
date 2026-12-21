@@ -45,7 +45,7 @@
 
 <p align="center">
   <a href="https://github.com/Yescrypt/Persona"><img src="profile/cards/project-persona.svg" width="49%" alt="Persona: Fast, persona-driven CLI password generator written in Go. (Go)"></a>
-  <a href="https://t.me/CyberSecurityVakansiya"><img src="profile/cards/project-cybersecurityvakansiya.svg" width="49%" alt="CyberSecurityVakansiya: Telegram hiring platform I founded for Uzbekistan&#39;s cybersecurity community. (Telegram)"></a>
+  <a href="https://t.me/CyberVakansiya"><img src="profile/cards/project-cybersecurityvakansiya.svg" width="49%" alt="CyberVakansiya: Telegram hiring platform I founded for Uzbekistan&#39;s cybersecurity community. (Telegram)"></a>
 </p>
 
 <p align="center">
