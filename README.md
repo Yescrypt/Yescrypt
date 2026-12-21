@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <img src="profile/cards/whoami.svg" width="100%" alt="I&#39;m a penetration tester and full-stack developer based in Tashkent. I test web applications, APIs and networks and report findings with remediation guidance. I build open-source security tools and have mentored 70+ learners.">
+</p>
+
+<p align="center">
   <img src="profile/cards/about.svg" width="100%" alt="About: research: investigating a potential CVE (2026-12); learn: AI-assisted malware analysis (2026-12); ship: ToolBook, an offline pentest cheat sheet (2026-11); init: started on GitHub (2024-07)">
 </p>
 
@@ -13,12 +17,16 @@
 </p>
 
 <p align="center">
-  <img src="profile/cards/stats.svg" width="49%" alt="GitHub stats: 397 commits in the last year, 106 pull requests, 37 issues, 120 stars, 54 repos">
+  <img src="profile/cards/toolbox.svg" width="100%" alt="Toolbox. Web &amp; API testing: Burp Suite, ZAP, sqlmap, WPScan, Arjun, Katana, Nikto; Vulnerability scan: Tenable Nessus, Greenbone OpenVAS, Pentest-Tools.com, Nuclei; Network &amp; system: Nmap, Naabu, Wireshark, enum4linux, Metasploit, Penelope; Password auditing: Hydra, Patator, Medusa, Legba, hashcat, John the Ripper; Exposure &amp; DNS: Shodan, Censys, crt.sh, DNSDumpster, urlscan.io, Wayback Machine; IOC enrichment: VirusTotal, AbuseIPDB; Discovery &amp; OSINT: Amass, Subfinder, theHarvester, SpiderFoot, Maltego, ExifTool; Servers &amp; databases: Linux, Bash, Docker, PostgreSQL, MySQL, SQLite, RBAC; Development: Go, Python, Django, JavaScript, HTML, CSS, React, Three.js, Git, GitHub Actions; AI &amp; LLM: Claude, ChatGPT, DeepSeek, PentestGPT, HackerAI, ShellGPT">
+</p>
+
+<p align="center">
+  <img src="profile/cards/stats.svg" width="49%" alt="GitHub stats: 398 commits in the last year, 106 pull requests, 37 issues, 120 stars, 54 repos">
   <img src="profile/cards/languages.svg" width="49%" alt="Languages: Python 32%, Go 19%, TypeScript 17%, CSS 11%, HTML 9%, Other 12%">
 </p>
 
 <p align="center">
-  <img src="profile/cards/streak.svg" width="100%" alt="554 contributions in the last year; current streak 1 days; longest streak 8 days">
+  <img src="profile/cards/streak.svg" width="100%" alt="555 contributions in the last year; current streak 1 days; longest streak 8 days">
 </p>
 
 <p align="center">
@@ -33,6 +41,11 @@
 <p align="center">
   <a href="https://github.com/Yescrypt/lids"><img src="profile/cards/project-lids.svg" width="49%" alt="LIDS: Lightweight Linux monitoring agent that sends real-time alerts. (Python)"></a>
   <a href="https://github.com/Yescrypt/ProbeSuite"><img src="profile/cards/project-probesuite.svg" width="49%" alt="ProbeSuite: Modular toolkit for security assessments and structured reports. (Python)"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Yescrypt/Persona"><img src="profile/cards/project-persona.svg" width="49%" alt="Persona: Fast, persona-driven CLI password generator written in Go. (Go)"></a>
+  <a href="https://t.me/CyberSecurityVakansiya"><img src="profile/cards/project-cybersecurityvakansiya.svg" width="49%" alt="CyberSecurityVakansiya: Telegram hiring platform I founded for Uzbekistan&#39;s cybersecurity community. (Telegram)"></a>
 </p>
 
 <p align="center">
