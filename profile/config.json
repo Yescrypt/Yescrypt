@@ -1,0 +1,46 @@
+{
+  "username": "Yescrypt",
+  "name": "OUTIS",
+  "role": "Penetration tester & security mentor",
+  "location": "Tashkent, Uzbekistan",
+  "photo": "profile/photo.jpg",
+  "crop": { "x": 0.5, "y": 0.45, "size": 0.9 },
+  "backgroundTolerance": 42,
+  "about": [
+    { "message": "research: investigating a potential CVE", "date": "2026-12" },
+    { "message": "learn: AI-assisted malware analysis", "date": "2026-12" },
+    { "message": "ship: ToolBook, an offline pentest cheat sheet", "date": "2026-11" },
+    { "message": "init: started on GitHub", "date": "2024-07" }
+  ],
+  "stack": [
+    { "name": "Kali Linux", "icon": "kalilinux" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Bash", "icon": "gnubash" },
+    { "name": "Go", "icon": "go" },
+    { "name": "Django", "icon": "django" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Burp Suite", "icon": "burpsuite" },
+    { "name": "ZAP", "icon": "zap" },
+    { "name": "Nmap", "icon": "nmap" },
+    { "name": "Metasploit", "icon": "metasploit" },
+    { "name": "Wireshark", "icon": "wireshark" }
+  ],
+  "projects": [
+    { "name": "ToolBook", "url": "https://github.com/Yescrypt/ToolBook", "description": "Offline reference of security commands, explained in English and Uzbek.", "language": "Go", "tags": ["pentest", "sqlite", "self-hosted"] },
+    { "name": "DSIPS", "url": "https://github.com/Yescrypt/DSIPS", "description": "IDS/IPS for Linux servers with automatic IP blocking and Telegram alerts.", "language": "Python", "tags": ["ids-ips", "linux", "telegram"] },
+    { "name": "LIDS", "url": "https://github.com/Yescrypt/lids", "description": "Lightweight Linux monitoring agent that sends real-time alerts.", "language": "Python", "tags": ["monitoring", "linux", "alerts"] },
+    { "name": "ProbeSuite", "url": "https://github.com/Yescrypt/ProbeSuite", "description": "Modular toolkit for security assessments and structured reports.", "language": "Python", "tags": ["pentest", "reporting"] }
+  ],
+  "links": [
+    { "label": "Telegram", "url": "https://t.me/oultris_agent", "icon": "telegram" },
+    { "label": "GitHub", "url": "https://github.com/Yescrypt", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/oultris", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:yescrypt571@gmail.com", "icon": "email" }
+  ],
+  "colors": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"] }
+}
