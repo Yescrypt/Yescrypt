@@ -149,8 +149,8 @@
       ]
     },
     {
-      "name": "CyberSecurityVakansiya",
-      "url": "https://t.me/CyberSecurityVakansiya",
+      "name": "CyberVakansiya",
+      "url": "https://t.me/CyberVakansiya",
       "description": "Telegram hiring platform I founded for Uzbekistan's cybersecurity community.",
       "language": "Telegram",
       "tags": [
@@ -177,7 +177,7 @@
     },
     {
       "label": "Email",
-      "url": "mailto:yescrypt571@gmail.com",
+      "url": "https://mail.google.com/mail/?view=cm&fs=1&to=yescrypt571@gmail.com",
       "icon": "email"
     }
   ],

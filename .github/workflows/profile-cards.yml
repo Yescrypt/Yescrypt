@@ -29,7 +29,7 @@ jobs:
       - run: npm ci
       - run: node profile/fetch.mjs
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
       - run: node profile/render.mjs
       - name: Commit if something changed
         run: |
