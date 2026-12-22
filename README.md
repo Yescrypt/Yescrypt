@@ -21,12 +21,12 @@
 </p>
 
 <p align="center">
-  <img src="profile/cards/stats.svg" width="49%" alt="GitHub stats: 404 commits in the last year, 106 pull requests, 37 issues, 120 stars, 54 repos">
+  <img src="profile/cards/stats.svg" width="49%" alt="GitHub stats: 408 commits in the last year, 106 pull requests, 37 issues, 120 stars, 54 repos">
   <img src="profile/cards/languages.svg" width="49%" alt="Languages: Python 32%, Go 19%, TypeScript 17%, CSS 11%, HTML 9%, Other 12%">
 </p>
 
 <p align="center">
-  <img src="profile/cards/streak.svg" width="100%" alt="561 contributions in the last year; current streak 1 days; longest streak 8 days">
+  <img src="profile/cards/streak.svg" width="100%" alt="565 contributions in the last year; current streak 1 days; longest streak 8 days">
 </p>
 
 <p align="center">
