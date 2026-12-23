@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <img src="profile/cards/streak.svg" width="100%" alt="565 contributions in the last year; current streak 1 days; longest streak 8 days">
+  <img src="profile/cards/streak.svg" width="100%" alt="565 contributions in the last year; current streak 0 days; longest streak 8 days">
 </p>
 
 <p align="center">
