@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="profile/cards/stats.svg" width="49%" alt="GitHub stats: 408 commits in the last year, 106 pull requests, 37 issues, 120 stars, 54 repos">
+  <img src="profile/cards/stats.svg" width="49%" alt="GitHub stats: 408 commits in the last year, 106 pull requests, 37 issues, 121 stars, 54 repos">
   <img src="profile/cards/languages.svg" width="49%" alt="Languages: Python 32%, Go 19%, TypeScript 17%, CSS 11%, HTML 9%, Other 12%">
 </p>
 
